@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: forecast-dashboard
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn forecast_dashboard_dash:server
